@@ -6,12 +6,10 @@ import "./globals.css"
 
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
-// <CHANGE> Updated metadata for Brain-O-Matic app
 export const metadata: Metadata = {
   title: "Brain-O-Matic 5000 — CNN Diagnostic Visualization",
-  description: "A pixel-art physiology diagram showing how a CNN analyzes brain scans",
-  generator: "v0.app",
-  // ... existing code ...
+  description:
+    "Visualize the inner workings of a Convolutional Neural Network (CNN) trained to detect brain tumors from MRI scans.",
 }
 
 export default function RootLayout({
